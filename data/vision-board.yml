@@ -543,6 +543,15 @@
   image: /vision/tiles/npo-next-generation.webp
   imageAlt: 若者が主体となって円卓で話し合うNPO活動のイラスト
 
+- id: coaching-sales-growth
+  title: コーチングを学び、2029年末までに売上を10倍にする
+  label: COACHING & GROWTH
+  caption: 小島さんのコーチングを継続して受け、自分でもコーチングを習得する。その学びを仕事に活かし、2029年末までに売上を10倍にする。
+  category: Work
+  status: next
+  feasibility: medium
+  size: text
+
 - id: financial-freedom
   title: 選べる自由をつくる
   label: FINANCIAL FREEDOM
